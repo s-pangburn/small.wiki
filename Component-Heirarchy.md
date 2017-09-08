@@ -2,21 +2,21 @@
  + `App`
 
 ### `GreetingContainer`
- + Greeting
+ + `Greeting`
 
 ### `LoginModalContainer`
- + LoginModal
+ + `LoginModal`
 
 ### `FeedContainer`
- + Feed
- + StoryLinkItem
+ + `Feed`
+ + `StoryLinkItem`
 
 ### `StoryContainer`
- + Story
-  + Author
+ + `Story`
+  + `Author`
 
 ### `StoryFormContainer`
- + StoryForm
+ + `StoryForm`
 
 ### `CommentsContainer`
  + `Comment`

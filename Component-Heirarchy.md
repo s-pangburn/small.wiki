@@ -28,13 +28,3 @@
 
 **FollowsContainer**
  - Follows/Followers
-
-## Routes
-
-|Path   | Component   |
-|-------|-------------|
-| "/signup" | "LoginModalContainer" |
-| "/login" | "LoginModalContainer" |
-| "/:userId/:postId" | "StoryContainer" |
-| "/feed" | "FeedContainer" |
-| "/stories/new" | "StoryFormContainer"

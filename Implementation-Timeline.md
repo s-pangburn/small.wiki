@@ -19,7 +19,7 @@ the API.
 
 **Objective:** Users can like other user's posts.
 
-### Bonus Features (TBD)
+## Bonus Features (TBD)
 - [ ] Topics/Categories
 - [ ] Bookmarks
 - [ ] User Profiles

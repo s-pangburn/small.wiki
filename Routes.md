@@ -42,3 +42,13 @@
 - `GET /api/likes/:postId`: get all likes for a post
 - `POST /api/likes`
 - `DELETE /api/likes/id`
+
+## Frontend Routes
+
+|Path   | Component   |
+|-------|-------------|
+| "/signup" | "LoginModalContainer" |
+| "/login" | "LoginModalContainer" |
+| "/:userId/:postId" | "StoryContainer" |
+| "/feed" | "FeedContainer" |
+| "/stories/new" | "StoryFormContainer"

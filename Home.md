@@ -7,6 +7,7 @@ Welcome to the small wiki!
 [heroku]: https://small-project.herokuapp.com/
 
 + [MVP list](https://github.com/s-pangburn/small/wiki/MVP-List)
++ [Timeline](https://github.com/s-pangburn/small/wiki/Timeline)
 + [Schema](https://github.com/s-pangburn/small/wiki/Schema)
 + [Routes](https://github.com/s-pangburn/small/wiki/Routes)
 + [Sample State](https://github.com/s-pangburn/small/wiki/Sample-State)

@@ -1,24 +1,18 @@
 # API Endpoints
 
-## HTML API
-
-### Root
-
-- `GET /` - loads React web app
-
 ## JSON API
 
-`### users`
+### `users`
 
 - `POST /api/users`
 - `PATCH /api/users/:id`
 
-`### session`
+### `session`
 
 - `POST /api/session`
 - `DELETE /api/session`
 
-`### stories`
+### `stories`
 
 - `GET /api/stories`
 - `POST /api/stories`
@@ -26,7 +20,7 @@
 - `PATCH /api/stories/:id`
 - `DELETE /api/stories/:id`
 
-`### comments`
+### `comments`
 
 - A story's comments will be displayed in the show template for that story
 - `POST /api/comments`
@@ -35,14 +29,14 @@
 - `DELETE /api/comments/:id`
 - `GET /api/comments/:userId`: get all comments for a user(?)
 
-`### follows`
+### `follows`
 
 - `GET /api/follows/:followerId`: get all follows for a user
 - `GET /api/follows/:followeeId`: get all followers for a user
 - `POST /api/follows`
 - `DELETE /api/follows/:id`
 
-`### likes`
+### `likes`
 
 - `GET /api/likes/:userId`: get all likes for a user
 - `GET /api/likes/:postId`: get all likes for a post

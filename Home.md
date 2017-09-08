@@ -6,9 +6,9 @@ Welcome to the small wiki!
 
 [heroku]: https://small-project.herokuapp.com/
 
-+ MVP list
-+ Schema
-+ Routes
-+ Sample State
-+ Component Heirarchy
-+ Wireframes
++ [MVP list](https://github.com/s-pangburn/small/wiki/MVP-List)
++ [Schema] (https://github.com/s-pangburn/small/wiki/Schema)
++ [Routes] (https://github.com/s-pangburn/small/wiki/Routes)
++ [Sample State] (https://github.com/s-pangburn/small/wiki/Sample-State)
++ [Component Heirarchy] (https://github.com/s-pangburn/small/wiki/Component-Heirarchy)
++ [Wireframes] (https://github.com/s-pangburn/small/wiki/Wireframes)

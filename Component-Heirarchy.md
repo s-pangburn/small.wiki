@@ -1,30 +1,30 @@
 ### **Entry**
 
-**Root**
- - App
+### `Root`
+ + `App`
 
-**GreetingContainer**
- - Greeting
+### `GreetingContainer`
+ + Greeting
 
-**LoginModalContainer**
- - LoginModal
+### `LoginModalContainer`
+ + LoginModal
 
-**FeedContainer**
- - Feed
- - StoryLinkItem
+### `FeedContainer`
+ + Feed
+ + StoryLinkItem
 
-**StoryContainer**
- - Story
-  * Author
+### `StoryContainer`
+ + Story
+  + Author
 
-**StoryFormContainer**
- - StoryForm
+### `StoryFormContainer`
+ + StoryForm
 
-**CommentsContainer**
- - Comment
+### `CommentsContainer`
+ + `Comment`
 
-**CommentFormContainer**
- - CommentForm
+### `CommentFormContainer`
+ + `CommentForm`
 
-**FollowsContainer**
- - Follows/Followers
+### `FollowsContainer`
+ + `Follows/Followers`

@@ -1,6 +1,4 @@
-## Component Hierarchy
-
-**Entry**
+### **Entry**
 
 **Root**
  - App
